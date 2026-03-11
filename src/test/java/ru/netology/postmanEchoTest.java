@@ -14,7 +14,7 @@ public class postmanEchoTest {
                 .when()
                 .post("/post")
                 .then()
-                .statusCode(300)
+                .statusCode(200)
                 .body("data", equalTo("some data"));
     }
 }
